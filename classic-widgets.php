@@ -5,7 +5,7 @@
  * Plugin Name: Classic Widgets
  * Plugin URI:  https://wordpress.org/plugins/classic-widgets/
  * Description: Enables the classic widgets settings screens in Appearance - Widgets and the Customizer. Disables the block editor from managing widgets.
- * Version:     0.1
+ * Version:     0.2
  * Author:      WordPress Contributors
  * Author URI:  https://github.com/WordPress/classic-widgets/
  * License:     GPLv2 or later
@@ -30,4 +30,4 @@ if ( ! defined( 'ABSPATH' ) ) {
 // Disables the block editor from managing widgets in the Gutenberg plugin.
 add_filter( 'gutenberg_use_widgets_block_editor', '__return_false' );
 // Disables the block editor from managing widgets.
-add_filter( 'wp_use_widgets_block_editor', '__return_false' );
+add_filter( 'use_widgets_block_editor', '__return_false' );
